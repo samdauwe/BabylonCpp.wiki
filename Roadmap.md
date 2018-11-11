@@ -1,10 +1,20 @@
 # November 2018
 - [ ] Integrate [JSON for Modern C++](https://github.com/nlohmann/json) for cleaner and more modern code
 - [ ] Update to Babylon.js version v3.3
-- [ ] Add Multi-Views example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_multi-views))
+- [x] Add Multi-Views example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_multi-views))
 - [ ] Add Physically Based Rendering (PBR) examples ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
 - [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Fix easing functions examples
+- [ ] Add [Post-processes](http://doc.babylonjs.com/how_to/How_to_use_PostProcessRenderPipeline) examples
+    - [x] Black and white then blur scene
+    - [x] Convolution Post-process Scene ([Documentation](https://doc.babylonjs.com/api/classes/babylon.convolutionpostprocess))
+- [ ] Add reflection examples ([Documentation](https://doc.babylonjs.com/how_to/reflect#reflection))
+    - [x] Equirectangular map as reflection texture
+    - [x] Mirrors ([Documentation](https://doc.babylonjs.com/how_to/reflect#mirrors))
+- [x] Add render target texture examples
+    - [x] Portals Scene
+    - [x] Custom render targets
+- [x] Fix [instanced based rendering](https://doc.babylonjs.com/how_to/how_to_use_instances) and add example
 
 # October 2018
 - [x] Add feature list overview page
