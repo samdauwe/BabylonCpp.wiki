@@ -1,15 +1,30 @@
-# November 2018
-- [ ] Integrate [JSON for Modern C++](https://github.com/nlohmann/json) for cleaner and more modern code
+# December 2018
 - [ ] Update to Babylon.js version v3.3
-- [x] Add Multi-Views example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_multi-views))
-- [ ] Add Physically Based Rendering (PBR) examples ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
+- [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
+- [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
+- [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
 - [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
-- [ ] Fix easing functions examples
-- [ ] Add [Post-processes](http://doc.babylonjs.com/how_to/How_to_use_PostProcessRenderPipeline) examples
+- [ ] Finish materials library
+    - [ ] Fix camera movement issue
+    - [ ] Add Fire Material example
+    - [ ] Add Fur Material example
+- [ ] Add bones and skeletons example ([Documentation](https://doc.babylonjs.com/How_To/How_to_use_Bones_and_Skeletons))
+    - [ ] Fix model loading issues
+    - [ ] Debug animations
+- [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
+    - [ ] Fix Mixamo model loading
+    - [ ] Debug animations
+
+# November 2018
+- [x] Integrate [JSON for Modern C++](https://github.com/nlohmann/json) for cleaner and more modern code
+- [x] Add Multi-Views example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_multi-views))
+- [x] Add basic [Post-processes](http://doc.babylonjs.com/how_to/How_to_use_PostProcessRenderPipeline) examples
     - [x] Black and white then blur scene
     - [x] Convolution Post-process Scene ([Documentation](https://doc.babylonjs.com/api/classes/babylon.convolutionpostprocess))
-- [ ] Add reflection examples ([Documentation](https://doc.babylonjs.com/how_to/reflect#reflection))
-    - [x] Equirectangular map as reflection texture
+- [x] Add reflection examples ([Documentation](https://doc.babylonjs.com/how_to/reflect#reflection))
+    - [x] Equirectangular map as reflection texture ([Documentation](https://doc.babylonjs.com/how_to/reflect))
+    - [x] High Dynamic Range (HDR) cube texture scene ([Documentation](https://doc.babylonjs.com/how_to/reflect#hdrcubetexture))
+    - [x] Spherical Reflection Texture scene ([Documentation](https://doc.babylonjs.com/how_to/reflect#spherical-reflection-texture)
     - [x] Mirrors ([Documentation](https://doc.babylonjs.com/how_to/reflect#mirrors))
 - [x] Add render target texture examples
     - [x] Portals Scene
@@ -21,7 +36,7 @@
 - [x] Add examples for rendering sky boxes ([Documentation](https://doc.babylonjs.com/babylon101/environment))
     - [x] 6 sky texture based example ([Documentation](https://doc.babylonjs.com/how_to/skybox))
     - [x] DDS texture based example
-- [x] Add StandardMaterial example ([Documentation](https://doc.babylonjs.com/api/classes/babylon.standardmaterial))
+- [x] Add StandardMaterial examples ([Documentation](https://doc.babylonjs.com/api/classes/babylon.standardmaterial))
     - [x] Glossiness and roughness example
     - [x] Refraction and Reflection example
 - [x] Add Lens Flares example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_lens_flares))
