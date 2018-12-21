@@ -1,18 +1,30 @@
-# December 2018
-- [ ] Update to Babylon.js version v3.3
+# January 2019
+- [ ] Resolve VS2017 issues
+    - [ ] Enable unit tests
+    - [ ] Resolve compiler warnings
+    - [ ] Re-enable AppVeyor builds
+    - [ ] Resolve threading blocking issue in logging destructor
+    - [ ] Test examples
 - [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
 - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
 - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
 - [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
+- [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
+    - [ ] Fix Mixamo model loading
+    - [ ] Debug animation blending
+
+# December 2018
+- [ ] Finish update to Babylon.js version v3.3
+- [x] Add Follow Camera examples ([Documentation](https://doc.babylonjs.com/babylon101/cameras#followcamera))
+    - [x] Follow Camera Scene with box instances
+    - [x] Rollercoaster Scene
+- [x] Add ENV texture loading functionality (Not working yet!)
 - [ ] Finish materials library
     - [ ] Fix camera movement issue
     - [ ] Add Fire Material example
     - [ ] Add Fur Material example
 - [ ] Add bones and skeletons example ([Documentation](https://doc.babylonjs.com/How_To/How_to_use_Bones_and_Skeletons))
     - [ ] Fix model loading issues
-    - [ ] Debug animations
-- [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
-    - [ ] Fix Mixamo model loading
     - [ ] Debug animations
 
 # November 2018
