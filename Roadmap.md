@@ -3,7 +3,7 @@
     - [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
     - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
     - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
-    - [ ] Fix 360 photos example issues ([Documentation]
+    - [ ] Fix 360 photos example issues ([Documentation](https://doc.babylonjs.com/how_to/360photodome))
 - [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
     - [ ] Fix Mixamo model loading
