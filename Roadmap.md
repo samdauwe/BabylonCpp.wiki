@@ -1,33 +1,56 @@
-# January 2019
+# [ ] February 2019
+- [ ] Resolve example scenes issues
+    - [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
+    - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
+    - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
+    - [ ] Fix 360 photos example issues ([Documentation]
+- [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
+- [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
+    - [ ] Fix Mixamo model loading
+    - [ ] Debug animation blending
+
+# [ ] January 2019
 - [ ] Resolve VS2017 issues
     - [ ] Enable unit tests
     - [ ] Resolve compiler warnings
     - [ ] Re-enable AppVeyor builds
     - [ ] Resolve threading blocking issue in logging destructor
     - [ ] Test examples
-- [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
-- [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
-- [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
-- [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
-- [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
-    - [ ] Fix Mixamo model loading
-    - [ ] Debug animation blending
-
-# December 2018
-- [ ] Finish update to Babylon.js version v3.3
-- [x] Add Follow Camera examples ([Documentation](https://doc.babylonjs.com/babylon101/cameras#followcamera))
-    - [x] Follow Camera Scene with box instances
-    - [x] Rollercoaster Scene
-- [x] Add ENV texture loading functionality (Not working yet!)
+- [ ] Improve code quality
+    - [ ] Improve smart pointer usage
+    - [ ] Add support for async functions
 - [ ] Finish materials library
     - [ ] Fix camera movement issue
     - [ ] Add Fire Material example
     - [ ] Add Fur Material example
-- [ ] Add bones and skeletons example ([Documentation](https://doc.babylonjs.com/How_To/How_to_use_Bones_and_Skeletons))
+- [ ] Add basic bones and skeletons example ([Documentation](https://doc.babylonjs.com/How_To/How_to_use_Bones_and_Skeletons))
     - [ ] Fix model loading issues
     - [ ] Debug animations
 
-# November 2018
+# [x] December 2018
+- [x] Finish update to Babylon.js version v3.3.0
+- [x] Add Follow Camera examples ([Documentation](https://doc.babylonjs.com/babylon101/cameras#followcamera))
+    - [x] Follow Camera Scene with box instances
+    - [x] Rollercoaster Scene
+- [x] Add ENV texture loading functionality (Not working yet!)
+- [x] Add 'Look at' example ([Documentation](https://doc.babylonjs.com/api/classes/babylon.abstractmesh#lookat))
+- [x] Add Intersections example ([Documentation](https://doc.babylonjs.com/babylon101/intersect_collisions_-_mesh))
+- [x] Add Custom postprocesses examples([Documentation](http://doc.babylonjs.com/how_to/how_to_use_postprocesses#custom-postprocesses))
+    - [x] Dawn Bringer example
+    - [x] Heatwave example
+    - [x] RGB Shift Glitch example
+- [x] Volumetric Light Scattering (Not working yet!) ([Documentation](https://doc.babylonjs.com/how_to/using_the_volumetric_lightscattering_post-process))
+- [x] 360 photos example (Not working yet!) ([Documentation](https://doc.babylonjs.com/how_to/360photodome))
+- [x] Add test scenes  ([Documentation](https://doc.babylonjs.com/whats-new))
+    - [x] v2.2.0 demo scenes
+        - [x] Edges Render Scene
+    - [x] v3.0.0 demo scenes
+        - [x] Ray Helper Scene
+        - [x] Kernel Based Blur Scene
+        - [x] Blur Mode For Mirrors Scene
+        - [x] Multi Sample Render Targets Scene
+
+# [x] November 2018
 - [x] Integrate [JSON for Modern C++](https://github.com/nlohmann/json) for cleaner and more modern code
 - [x] Add Multi-Views example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_multi-views))
 - [x] Add basic [Post-processes](http://doc.babylonjs.com/how_to/How_to_use_PostProcessRenderPipeline) examples
@@ -43,7 +66,7 @@
     - [x] Custom render targets
 - [x] Fix [instanced based rendering](https://doc.babylonjs.com/how_to/how_to_use_instances) and add example
 
-# October 2018
+# [x] October 2018
 - [x] Add feature list overview page
 - [x] Add examples for rendering sky boxes ([Documentation](https://doc.babylonjs.com/babylon101/environment))
     - [x] 6 sky texture based example ([Documentation](https://doc.babylonjs.com/how_to/skybox))
