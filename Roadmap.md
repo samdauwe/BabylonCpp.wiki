@@ -23,9 +23,19 @@
     - [ ] Fix camera movement issue
     - [ ] Add Fire Material example
     - [ ] Add Fur Material example
-- [ ] Add basic bones and skeletons example ([Documentation](https://doc.babylonjs.com/How_To/How_to_use_Bones_and_Skeletons))
-    - [ ] Fix model loading issues
-    - [ ] Debug animations
+- [x] Add core features examples
+    - [x] Example of how to apply a material to individual faces ([Documentation](https://doc.babylonjs.com/how_to/createbox_per_face_textures_and_colors))
+    - [x] Clip planes example ([Documentation](https://doc.babylonjs.com/how_to/clip_planes))
+    - [x] Local cubemaps example ([Documentation](https://doc.babylonjs.com/how_to/reflect#cubetexture))
+- [x] Add code sippets tests ([index](https://doc.babylonjs.com/snippets/))
+    - [x] Minimise Vertices ([Documentation](https://doc.babylonjs.com/snippets/minimise_vertices))
+    - [x] Spherical Panning ([Documentation](https://doc.babylonjs.com/snippets/sphericalpanning))
+    - [x] Check When Point is Inside a Mesh ([Documentation](https://doc.babylonjs.com/snippets/isinside))
+    - [x] Create Points Inside a Mesh ([Documentation](https://doc.babylonjs.com/snippets/innermeshpoints))
+- [x] Debug and add .babylon file format loading examples (Dude.babylon, babylonJS_logo_v3.babylon, candle.babylon, dummy3.babylon, Rabbit.babylon, Suzanne.babylon)
+- [x] Add basic bones and skeletons (rotation) example ([Documentation](https://doc.babylonjs.com/How_To/How_to_use_Bones_and_Skeletons))
+    - [x] Fix model loading issues
+    - [x] Debug animations
 
 # [x] December 2018
 - [x] Finish update to Babylon.js version v3.3.0
