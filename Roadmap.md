@@ -1,4 +1,19 @@
+# [ ] March 2019
+- [ ] Improve code quality
+    - [ ] Improve smart pointer usage
+    - [ ] Add support for async functions
+- [ ] Add [Sponza demo](http://www.babylonjs.com/Demos/Sponza/)
+- [ ] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
+- [ ] Finish materials library
+    - [ ] Fix camera movement issue
+    - [ ] Add Fire Material example
+    - [ ] Add Fur Material example
+
 # [ ] February 2019
+- [ ] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer)
+- [ ] Resolve VS2017 issues
+    - [ ] Enable unit tests
+    - [ ] Test examples
 - [ ] Resolve example scenes issues
     - [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
     - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
@@ -11,18 +26,10 @@
 
 # [ ] January 2019
 - [ ] Resolve VS2017 issues
-    - [ ] Enable unit tests
+    - [x] Resolve compiler error
     - [ ] Resolve compiler warnings
-    - [ ] Re-enable AppVeyor builds
-    - [ ] Resolve threading blocking issue in logging destructor
-    - [ ] Test examples
-- [ ] Improve code quality
-    - [ ] Improve smart pointer usage
-    - [ ] Add support for async functions
-- [ ] Finish materials library
-    - [ ] Fix camera movement issue
-    - [ ] Add Fire Material example
-    - [ ] Add Fur Material example
+    - [x] Re-enable AppVeyor builds
+    - [x] Resolve threading blocking issue in logging destructor
 - [x] Add core features examples
     - [x] Example of how to apply a material to individual faces ([Documentation](https://doc.babylonjs.com/how_to/createbox_per_face_textures_and_colors))
     - [x] Clip planes example ([Documentation](https://doc.babylonjs.com/how_to/clip_planes))
