@@ -24,10 +24,10 @@
     - [ ] Fix Mixamo model loading
     - [ ] Debug animation blending
 
-# [ ] January 2019
-- [ ] Resolve VS2017 issues
+# [x] January 2019
+- [x] Resolve VS2017 issues
     - [x] Resolve compiler error
-    - [ ] Resolve compiler warnings
+    - [x] Resolve compiler warnings
     - [x] Re-enable AppVeyor builds
     - [x] Resolve threading blocking issue in logging destructor
 - [x] Add core features examples
