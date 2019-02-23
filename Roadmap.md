@@ -20,7 +20,7 @@
 - [ ] Improve code quality
     - [ ] Improve smart pointer usage
 - [ ] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
-- [ ] Add [glTF File Loader Plugin] (https://doc.babylonjs.com/how_to/gltf)
+- [ ] Add [glTF File Loader Plugin](https://doc.babylonjs.com/how_to/gltf)
     - [ ] Port main code
     - [ ] Test with basic glTF models ([Assets](https://github.com/cx20/gltf-test))
     - [ ] Add WebGL Cornell box for BabylonJS ([Assets](https://github.com/Vinc3r/cornellBox))
