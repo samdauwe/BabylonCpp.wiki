@@ -1,16 +1,7 @@
-# [ ] March 2019
-- [ ] Improve code quality
-    - [ ] Improve smart pointer usage
-    - [ ] Add support for async functions
+# [ ] April 2019
 - [ ] Add [Sponza demo](http://www.babylonjs.com/Demos/Sponza/)
 - [ ] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
-- [ ] Finish materials library
-    - [ ] Fix camera movement issue
-    - [ ] Add Fire Material example
-    - [ ] Add Fur Material example
-
-# [ ] February 2019
-- [ ] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer)
+- [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Resolve VS2017 issues
     - [ ] Enable unit tests
     - [ ] Test examples
@@ -18,12 +9,36 @@
     - [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
     - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
     - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
-    - [ ] Fix 360 photos example issues ([Documentation](https://doc.babylonjs.com/how_to/360photodome))
-- [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
-    - [ ] Fix Mixamo model loading
     - [ ] Debug animation blending
+- [ ] Finish materials library
+    - [ ] Fix camera movement issue
+    - [ ] Add Fire Material example
+    - [ ] Add Fur Material example
 
+# [ ] March 2019
+- [ ] Improve code quality
+    - [ ] Improve smart pointer usage
+- [ ] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
+- [ ] Add [glTF File Loader Plugin] (https://doc.babylonjs.com/how_to/gltf)
+    - [ ] Port main code
+    - [ ] Test with basic glTF models ([Assets](https://github.com/cx20/gltf-test))
+    - [ ] Add WebGL Cornell box for BabylonJS ([Assets](https://github.com/Vinc3r/cornellBox))
+
+# [x] February 2019
+- [x] Improve code quality
+    - [x] Add support for async functions
+- [x] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): first iteration
+    - [x] Remove old Inspector code
+    - [x] Port main BabylonJS inspector v2.0 code
+    - [x] Investigate ImGui tree rendering
+    - [x] Investigate how to mimic BabylonJS inspector v2.0 gui
+    - [x] Add Font Awesome 5.7.0 icons
+- [x] Resolve example scenes issues
+    - [x] Fix 360 photos example issues ([Documentation](https://doc.babylonjs.com/how_to/360photodome))
+- [x] Debug .babylon file format loading
+    - [x] Fix Mixamo model loading
+    
 # [x] January 2019
 - [x] Resolve VS2017 issues
     - [x] Resolve compiler error
