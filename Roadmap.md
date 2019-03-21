@@ -1,10 +1,7 @@
-# [ ] April 2019
+# [ ] May 2019
 - [ ] Add [Sponza demo](http://www.babylonjs.com/Demos/Sponza/)
 - [ ] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
 - [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
-- [ ] Resolve VS2017 issues
-    - [ ] Enable unit tests
-    - [ ] Test examples
 - [ ] Resolve example scenes issues
     - [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
     - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
@@ -16,13 +13,24 @@
     - [ ] Add Fire Material example
     - [ ] Add Fur Material example
 
-# [ ] March 2019
+# [ ] April 2019
 - [ ] Improve code quality
     - [ ] Improve smart pointer usage
 - [ ] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
-- [ ] Add [glTF File Loader Plugin](https://doc.babylonjs.com/how_to/gltf)
-    - [ ] Port main code
-    - [ ] Test with basic glTF models ([Assets](https://github.com/cx20/gltf-test))
+- [ ] Add glTF 2.0 Sample Models
+- [ ] Resolve VS2017 issues
+    - [ ] Enable unit tests
+    - [ ] Test examples
+
+# [ ] March 2019
+- [x] Add [glTF File Loader Plugin](https://doc.babylonjs.com/how_to/gltf)
+    - [x] Port main code
+    - [x] Test with basic glTF models ([Assets](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0))
+        - [x] [Triangle Without Indices](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/TriangleWithoutIndices)
+        - [ ] [Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Triangle)
+        - [ ] [Simple Meshes](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleMeshes)
+        - [ ] [Cameras](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Cameras)
+        - [ ] [Box](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Box)
     - [ ] Add WebGL Cornell box for BabylonJS ([Assets](https://github.com/Vinc3r/cornellBox))
 
 # [x] February 2019
