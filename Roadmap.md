@@ -25,12 +25,21 @@
 # [ ] March 2019
 - [x] Add [glTF File Loader Plugin](https://doc.babylonjs.com/how_to/gltf)
     - [x] Port main code
-    - [x] Test with basic glTF models ([Assets](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0))
+    - [x] Test with glTF models ([Assets](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0))
         - [x] [Triangle Without Indices](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/TriangleWithoutIndices)
-        - [ ] [Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Triangle)
-        - [ ] [Simple Meshes](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleMeshes)
-        - [ ] [Cameras](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Cameras)
-        - [ ] [Box](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Box)
+        - [x] [Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Triangle)
+        - [x] [Simple Meshes](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleMeshes)
+        - [x] [Simple Sparse Accessor](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleSparseAccessor)
+        - [x] [Cameras](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Cameras)
+        - [x] [Box](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Box)
+        - [x] [Box Interleaved](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxInterleaved)
+        - [x] [Box Textured](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxTextured)
+        - [ ] [Box Vertex Colors](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxVertexColors)
+        - [ ] [Duck](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Duck)
+        - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
+        - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
+        - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
+        - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
     - [ ] Add WebGL Cornell box for BabylonJS ([Assets](https://github.com/Vinc3r/cornellBox))
 
 # [x] February 2019
