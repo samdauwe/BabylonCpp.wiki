@@ -32,6 +32,7 @@
 - [ ] Resolve VS2017 issues
     - [ ] Enable unit tests
     - [ ] Test examples
+- [ ] Add feature info to the samples page and remove 'Feature list' wiki page
 
 # [x] March 2019
 - [x] Add [glTF File Loader Plugin](https://doc.babylonjs.com/how_to/gltf)
@@ -47,7 +48,6 @@
         - [x] [Box Textured](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxTextured)
         - [x] [Box Vertex Colors](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxVertexColors)
 - [x] Fix Sprites issues and add example
-- [x] Add feature info to the samples page and remove 'Feature list' wiki page
 
 # [x] February 2019
 - [x] Improve code quality
