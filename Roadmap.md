@@ -28,7 +28,7 @@
     - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
     - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
     - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
-    - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox)) for BabylonJS
+    - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
 - [ ] Resolve VS2017 issues
     - [ ] Enable unit tests
     - [ ] Test examples
@@ -115,7 +115,7 @@
 - [x] Add reflection examples ([Documentation](https://doc.babylonjs.com/how_to/reflect#reflection))
     - [x] Equirectangular map as reflection texture ([Documentation](https://doc.babylonjs.com/how_to/reflect))
     - [x] High Dynamic Range (HDR) cube texture scene ([Documentation](https://doc.babylonjs.com/how_to/reflect#hdrcubetexture))
-    - [x] Spherical Reflection Texture scene ([Documentation](https://doc.babylonjs.com/how_to/reflect#spherical-reflection-texture)
+    - [x] Spherical Reflection Texture scene ([Documentation](https://doc.babylonjs.com/how_to/reflect#spherical-reflection-texture))
     - [x] Mirrors ([Documentation](https://doc.babylonjs.com/how_to/reflect#mirrors))
 - [x] Add render target texture examples
     - [x] Portals Scene
