@@ -3,26 +3,37 @@
 - [ ] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
 - [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Resolve example scenes issues
-    - [ ] Fix Physically Based Rendering (PBR) example ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
-    - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
     - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
     - [ ] Debug animation blending
+- [ ] Improve code quality
+    - [ ] Improve smart pointer usage
 - [ ] Finish materials library
     - [ ] Fix camera movement issue
     - [ ] Add Fire Material example
     - [ ] Add Fur Material example
 
 # [ ] April 2019
-- [ ] Improve code quality
-    - [ ] Improve smart pointer usage
-- [ ] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
-- [ ] Add glTF 2.0 Sample Models
+- [ ] Refactor animation values update
+    - [ ] Remove any type and IReflect interface
+    - [ ] Fix animation value getters and setters
+    - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
+- [ ] Fix Physically Based Rendering (PBR) examples ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
+    - [ ] Fix PBR Metallic Roughness Material examples
+    - [ ] Fix PBR Specular Glossiness Material examples
+- [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
+- [ ] Test glTF 2.0 Sample Models
+    - [ ] [Duck](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Duck)
+    - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
+    - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
+    - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
+    - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
+    - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox)) for BabylonJS
 - [ ] Resolve VS2017 issues
     - [ ] Enable unit tests
     - [ ] Test examples
 
-# [ ] March 2019
+# [x] March 2019
 - [x] Add [glTF File Loader Plugin](https://doc.babylonjs.com/how_to/gltf)
     - [x] Port main code
     - [x] Test with glTF models ([Assets](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0))
@@ -35,12 +46,8 @@
         - [x] [Box Interleaved](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxInterleaved)
         - [x] [Box Textured](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxTextured)
         - [x] [Box Vertex Colors](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxVertexColors)
-        - [ ] [Duck](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Duck)
-        - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
-        - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
-        - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
-        - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
-    - [ ] Add WebGL Cornell box for BabylonJS ([Assets](https://github.com/Vinc3r/cornellBox))
+- [x] Fix Sprites issues and add example
+- [x] Add feature info to the samples page and remove 'Feature list' wiki page
 
 # [x] February 2019
 - [x] Improve code quality
