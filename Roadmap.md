@@ -1,4 +1,6 @@
-# [ ] May 2019
+# Roadmap towards Babylon.js 4.0.0
+
+## [ ] May 2019
 - [ ] Add [Sponza demo](http://www.babylonjs.com/Demos/Sponza/)
 - [ ] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
 - [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
@@ -13,11 +15,13 @@
     - [ ] Add Fire Material example
     - [ ] Add Fur Material example
 
-# [ ] April 2019
-- [ ] Refactor animation values update
-    - [ ] Remove any type and IReflect interface
-    - [ ] Fix animation value getters and setters
-    - [ ] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
+# Roadmap towards [Babylon.js 3.3.0](https://doc.babylonjs.com/whats-new)
+
+## [ ] April 2019
+- [x] Refactor animation values update
+    - [x] Remove IReflect interface
+    - [x] Fix animation value getters and setters
+    - [x] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
 - [ ] Fix Physically Based Rendering (PBR) examples ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
     - [ ] Fix PBR Metallic Roughness Material examples
     - [ ] Fix PBR Specular Glossiness Material examples
@@ -32,9 +36,9 @@
 - [ ] Resolve VS2017 issues
     - [ ] Enable unit tests
     - [ ] Test examples
-- [ ] Add feature info to the samples page and remove 'Feature list' wiki page
+- [x] Add feature info to the samples page and remove 'Feature list' wiki page
 
-# [x] March 2019
+## [x] March 2019
 - [x] Add [glTF File Loader Plugin](https://doc.babylonjs.com/how_to/gltf)
     - [x] Port main code
     - [x] Test with glTF models ([Assets](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0))
@@ -49,7 +53,7 @@
         - [x] [Box Vertex Colors](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxVertexColors)
 - [x] Fix Sprites issues and add example
 
-# [x] February 2019
+## [x] February 2019
 - [x] Improve code quality
     - [x] Add support for async functions
 - [x] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): first iteration
@@ -63,7 +67,7 @@
 - [x] Debug .babylon file format loading
     - [x] Fix Mixamo model loading
     
-# [x] January 2019
+## [x] January 2019
 - [x] Resolve VS2017 issues
     - [x] Resolve compiler error
     - [x] Resolve compiler warnings
@@ -83,7 +87,7 @@
     - [x] Fix model loading issues
     - [x] Debug animations
 
-# [x] December 2018
+## [x] December 2018
 - [x] Finish update to Babylon.js version v3.3.0
 - [x] Add Follow Camera examples ([Documentation](https://doc.babylonjs.com/babylon101/cameras#followcamera))
     - [x] Follow Camera Scene with box instances
@@ -106,7 +110,7 @@
         - [x] Blur Mode For Mirrors Scene
         - [x] Multi Sample Render Targets Scene
 
-# [x] November 2018
+## [x] November 2018
 - [x] Integrate [JSON for Modern C++](https://github.com/nlohmann/json) for cleaner and more modern code
 - [x] Add Multi-Views example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_multi-views))
 - [x] Add basic [Post-processes](http://doc.babylonjs.com/how_to/How_to_use_PostProcessRenderPipeline) examples
@@ -122,7 +126,7 @@
     - [x] Custom render targets
 - [x] Fix [instanced based rendering](https://doc.babylonjs.com/how_to/how_to_use_instances) and add example
 
-# [x] October 2018
+## [x] October 2018
 - [x] Add feature list overview page
 - [x] Add examples for rendering sky boxes ([Documentation](https://doc.babylonjs.com/babylon101/environment))
     - [x] 6 sky texture based example ([Documentation](https://doc.babylonjs.com/how_to/skybox))
