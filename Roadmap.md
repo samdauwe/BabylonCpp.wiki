@@ -22,10 +22,16 @@
     - [x] Remove IReflect interface
     - [x] Fix animation value getters and setters
     - [x] Fix easing functions examples ([Documentation](https://doc.babylonjs.com/babylon101/animations#easing-functions))
-- [ ] Fix Physically Based Rendering (PBR) examples ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
-    - [ ] Fix PBR Metallic Roughness Material examples
-    - [ ] Fix PBR Specular Glossiness Material examples
+- [x] Fix Physically Based Rendering (PBR) examples ([Documentation](https://doc.babylonjs.com/how_to/physically_based_rendering))
+    - [x] Fix PBR Metallic Roughness Material examples
+    - [x] Fix PBR Specular Glossiness Material examples
+- [x] Add examples:
+   - [x] Morph targets example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_morphtargets))
+   - [x] Glass wubble ball ([Documentation](https://doc.babylonjs.com/api/classes/babylon.abstractmesh#getverticesdata))
 - [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
+   - [x] Reimplement scene explorer
+   - [ ] Resolve property grid layout issues
+   - [ ] Add logging tab
 - [ ] Test glTF 2.0 Sample Models
     - [ ] [Duck](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Duck)
     - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
