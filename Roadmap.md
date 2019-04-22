@@ -28,6 +28,7 @@
 - [x] Add examples:
    - [x] Morph targets example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_morphtargets))
    - [x] Glass wubble ball ([Documentation](https://doc.babylonjs.com/api/classes/babylon.abstractmesh#getverticesdata))
+   - [x] Collisions Scene ([Documentation](https://doc.babylonjs.com/babylon101/cameras,_mesh_collisions_and_gravity))
 - [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
    - [x] Reimplement scene explorer
    - [ ] Resolve property grid layout issues
