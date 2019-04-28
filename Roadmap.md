@@ -1,23 +1,50 @@
 # Roadmap towards Babylon.js 4.0.0
 
-## [ ] May 2019
+## [ ] June 2019
 - [ ] Add [Sponza demo](http://www.babylonjs.com/Demos/Sponza/)
-- [ ] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
-- [ ] Add Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Resolve example scenes issues
     - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
+    - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
     - [ ] Debug animation blending
-- [ ] Improve code quality
-    - [ ] Improve smart pointer usage
 - [ ] Finish materials library
     - [ ] Fix camera movement issue
     - [ ] Add Fire Material example
     - [ ] Add Fur Material example
+- [ ] Resolve VS2017 issues
+    - [ ] Enable unit tests
+    - [ ] Test examples
+
+## [ ] May 2019
+- [ ] Start update to Babylon.js version v4.0.0
+- [ ] Improve build management
+    - [ ] Add Clang compiler to Travis CI
+    - [ ] Add MacOSX target to Travis CI
+- [ ] Improve code quality
+    - [ ] Improve smart pointer usage
+- [ ] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
+- [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
+   - [ ] Add texture preview
+   - [ ] Add post-process propery grids
+- [ ] Test glTF 2.0 Sample Models
+    - [ ] Simple models for testing individual features
+        - [ ] [Animated Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/AnimatedTriangle)
+        - [ ] [Animated Morph Cube](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/AnimatedMorphCube)
+        - [ ] [Animated Morph Sphere](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/AnimatedMorphSphere)
+        - [ ] [Simple Morph](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleMorph)
+        - [ ] [Interpolation Test](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/InterpolationTest)
+    - [ ] More complex models
+        - [ ] [Duck](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Duck)
+        - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
+        - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
+        - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
+        - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
+        - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
+
 
 # Roadmap towards [Babylon.js 3.3.0](https://doc.babylonjs.com/whats-new)
 
-## [ ] April 2019
+## [x] April 2019
 - [x] Refactor animation values update
     - [x] Remove IReflect interface
     - [x] Fix animation value getters and setters
@@ -29,35 +56,28 @@
    - [x] Morph targets example ([Documentation](https://doc.babylonjs.com/how_to/how_to_use_morphtargets))
    - [x] Glass wubble ball ([Documentation](https://doc.babylonjs.com/api/classes/babylon.abstractmesh#getverticesdata))
    - [x] Collisions Scene ([Documentation](https://doc.babylonjs.com/babylon101/cameras,_mesh_collisions_and_gravity))
-- [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
+- [x] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): second iteration
    - [x] Reimplement scene explorer
-   - [ ] Resolve property grid layout issues
-   - [ ] Add logging tab
-- [ ] Test glTF 2.0 Sample Models
-    - [ ] [Duck](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Duck)
-    - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
-    - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
-    - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
-    - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
-    - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
-- [ ] Resolve VS2017 issues
-    - [ ] Enable unit tests
-    - [ ] Test examples
+   - [x] Avoid callbacks in property lines where possible
+   - [x] Resolve property grid layout issues
+   - [x] Add logging tab
 - [x] Add feature info to the samples page and remove 'Feature list' wiki page
 
 ## [x] March 2019
 - [x] Add [glTF File Loader Plugin](https://doc.babylonjs.com/how_to/gltf)
     - [x] Port main code
     - [x] Test with glTF models ([Assets](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0))
-        - [x] [Triangle Without Indices](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/TriangleWithoutIndices)
-        - [x] [Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Triangle)
-        - [x] [Simple Meshes](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleMeshes)
-        - [x] [Simple Sparse Accessor](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleSparseAccessor)
-        - [x] [Cameras](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Cameras)
-        - [x] [Box](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Box)
-        - [x] [Box Interleaved](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxInterleaved)
-        - [x] [Box Textured](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxTextured)
-        - [x] [Box Vertex Colors](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxVertexColors)
+        - [x] Simple models for testing individual features
+            - [x] [Triangle Without Indices](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/TriangleWithoutIndices)
+            - [x] [Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Triangle)
+            - [x] [Simple Meshes](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleMeshes)
+            - [x] [Simple Sparse Accessor](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleSparseAccessor)
+            - [x] [Cameras](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Cameras)
+        - [x] More complex models
+            - [x] [Box](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Box)
+            - [x] [Box Interleaved](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxInterleaved)
+            - [x] [Box Textured](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxTextured)
+            - [x] [Box Vertex Colors](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/BoxVertexColors)
 - [x] Fix Sprites issues and add example
 
 ## [x] February 2019
