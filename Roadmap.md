@@ -25,7 +25,7 @@
 - [ ] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
 - [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
    - [ ] Add texture preview
-   - [ ] Add post-process propery grids
+   - [ ] Add post-process property grids
 - [ ] Test glTF 2.0 Sample Models
     - [ ] Simple models for testing individual features
         - [ ] [Animated Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/AnimatedTriangle)
