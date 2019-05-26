@@ -43,15 +43,15 @@
         - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
         - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
 
-## [ ] May 2019
+## [x] May 2019
 - [x] Start update to Babylon.js version v4.0.0 (-> 25 %)
 - [x] Improve build management
     - [x] Add Clang compiler to Travis CI
     - [x] Add MacOSX target to Travis CI
 - [x] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
     - [x] A lot of triangles with SPS (Not fully working yet!)
-- [ ] Test glTF 2.0 Sample Models
-    - [ ] Simple models for testing individual features
-        - [ ] [Animated Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/AnimatedTriangle)
-    - [ ] More complex models
-        - [ ] [Duck](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Duck)
+- [x] Test glTF 2.0 Sample Models
+    - [x] Simple models for testing individual features
+        - [x] [Animated Triangle](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/AnimatedTriangle)
+    - [x] More complex models
+        - [x] [Duck](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Duck)
