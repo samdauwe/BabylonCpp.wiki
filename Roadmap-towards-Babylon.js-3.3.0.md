@@ -1,5 +1,17 @@
 # Roadmap towards [Babylon.js 3.3.0](https://doc.babylonjs.com/whats-new)
 
+## [x] High Level Objectives
+- [x] Update to Babylon.js version v3.3.0
+- [x] Improve code quality
+- [x] Improve feature support:
+    - [x] PBR Materials
+    - [x] Meshes
+    - [x] Optimizations
+    - [x] Special FX
+    - [x] Textures
+- [x] Add inspector v2.0
+- [x] Support for basic glTF 2.0 model loading
+
 ## [x] April 2019
 - [x] Refactor animation values update
     - [x] Remove IReflect interface
