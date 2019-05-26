@@ -1,11 +1,11 @@
 # Roadmap towards [Babylon.js 4.0.0](https://doc.babylonjs.com/whats-new)
 
-## [ ] High Level Objectives
+## [ ] High level objectives
 - [ ] Update to Babylon.js version v4.0.0
 - [ ] Full Windows support
 - [ ] Improve [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer)
-- [ ] Improve support for advanced glTF 2.0 model loading
-- [ ] Improve feature support:
+- [ ] Improve support for advanced [glTF 2.0 model loading](https://doc.babylonjs.com/how_to/load_from_any_file_type)
+- [ ] Improve [feature support](https://doc.babylonjs.com/examples/):
     - [ ] Animated skeletons
     - [ ] Shadows
     - [ ] Special FX

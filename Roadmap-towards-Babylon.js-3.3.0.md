@@ -1,16 +1,16 @@
 # Roadmap towards [Babylon.js 3.3.0](https://doc.babylonjs.com/whats-new)
 
-## [x] High Level Objectives
+## [x] High level objectives
 - [x] Update to Babylon.js version v3.3.0
 - [x] Improve code quality
-- [x] Improve feature support:
+- [x] Improve [feature support](https://doc.babylonjs.com/examples/):
     - [x] PBR Materials
     - [x] Meshes
     - [x] Optimizations
     - [x] Special FX
     - [x] Textures
-- [x] Add inspector v2.0
-- [x] Support for basic glTF 2.0 model loading
+- [x] Add [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer)
+- [x] Support for basic [glTF 2.0 model loading](https://doc.babylonjs.com/how_to/load_from_any_file_type)
 
 ## [x] April 2019
 - [x] Refactor animation values update
