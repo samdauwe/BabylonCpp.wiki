@@ -10,20 +10,13 @@
     - [ ] Shadows
     - [ ] Special FX
 
-## [ ] July 2019
-- [ ] Update to Babylon.js version v4.0.0 (-> 75 %)
+## [ ] August 2019
+- [ ] Finish update to Babylon.js version v4.0.0
 - [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
     - [ ] Add texture preview
 - [ ] Resolve example scenes issues
     - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
-- [ ] Test glTF 2.0 Sample Models
-    - [ ] More complex models
-        - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
-        - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
-        - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
-        - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
-        - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
     - [ ] Debug animation blending
 - [ ] Finish materials library
@@ -34,22 +27,37 @@
     - [ ] Enable unit tests
     - [ ] Test examples
 
-## [ ] June 2019
+## [ ] July 2019
+- [ ] Update to Babylon.js version v4.0.0 (-> 75 %)
+- [ ] Finish update glTF loader to version v4.0.0
+- [ ] Test glTF 2.0 Sample Models
+    - [ ] Simple models for testing individual features
+        - [ ] [Simple Skin](https://github.com/cx20/gltf-test/tree/master/tutorialModels/SimpleSkin)
+        - [ ] [Interpolation Test](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/InterpolationTest)
+    - [ ] More complex models
+        - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
+        - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
+        - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
+        - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
+        - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
+    - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
+
+## [x] June 2019
 - [x] Update to Babylon.js version v4.0.0 (-> 50 %)
 - [x] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
     - [x] Add post-processes property grids
 - [x] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
     - [x] Buildings SPS scene
     - [x] Lighted SPS scene
-- [ ] Test glTF 2.0 Sample Models
-    - [ ] Simple models for testing individual features
+- [x] Test glTF 2.0 Sample Models
+    - [x] Simple models for testing individual features
         - [x] [Animated Morph Cube](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/AnimatedMorphCube)
         - [x] [Animated Morph Sphere](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/AnimatedMorphSphere)
         - [x] [Simple Morph](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/SimpleMorph)
-        - [ ] [Simple Material](https://github.com/cx20/gltf-test/tree/master/tutorialModels/SimpleMaterial)
-        - [ ] [Simple Texture](https://github.com/cx20/gltf-test/tree/master/tutorialModels/SimpleTexture)
-        - [ ] [Simple Skin](https://github.com/cx20/gltf-test/tree/master/tutorialModels/SimpleSkin)
-        - [ ] [Interpolation Test](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/InterpolationTest)
+        - [x] [Simple Material](https://github.com/cx20/gltf-test/tree/master/tutorialModels/SimpleMaterial)
+        - [x] [Simple Texture](https://github.com/cx20/gltf-test/tree/master/tutorialModels/SimpleTexture)
+    - [x] [PBR models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
+    - [x] [Further PBR models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
 
 ## [x] May 2019
 - [x] Start update to Babylon.js version v4.0.0 (-> 25 %)
