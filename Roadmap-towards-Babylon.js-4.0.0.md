@@ -29,6 +29,7 @@
 
 ## [ ] July 2019
 - [ ] Update to Babylon.js version v4.0.0 (-> 75 %)
+- [ ] Remove OimoCpp and replace it by [ammo.js](https://github.com/kripken/ammo.js/)
 - [ ] Finish update glTF loader to version v4.0.0
 - [ ] Test glTF 2.0 Sample Models
     - [ ] Simple models for testing individual features
