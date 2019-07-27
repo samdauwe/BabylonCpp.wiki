@@ -2,6 +2,11 @@
 
 ## [ ] High level objectives
 - [ ] Update to Babylon.js version v4.0.0
+    - [ ] Core library
+    - [ ] glTF loader
+    - [ ] Inspector
+    - [ ] Materials library
+    - [ ] Procedural textures library
 - [ ] Full Windows support
 - [ ] Full support for [glTF 2.0 model loading](https://doc.babylonjs.com/how_to/load_from_any_file_type)
 - [ ] Improve [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer)
@@ -10,10 +15,7 @@
     - [ ] Shadows
     - [ ] Special FX
 
-## [ ] August 2019
-- [ ] Finish update to Babylon.js version v4.0.0
-- [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
-    - [ ] Add texture preview
+## [ ] September 2019
 - [ ] Resolve example scenes issues
     - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
@@ -27,10 +29,12 @@
     - [ ] Enable unit tests
     - [ ] Test examples
 
-## [ ] July 2019
-- [ ] Update to Babylon.js version v4.0.0 (-> 75 %)
-- [ ] Remove OimoCpp and replace it by [ammo.js](https://github.com/kripken/ammo.js/)
+## [ ] August 2019
+- [ ] Finish update BabylonCpp core library to v4.0.0
 - [ ] Finish update glTF loader to version v4.0.0
+- [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
+    - [ ] Add texture preview
+- [ ] Add [ammo.js](https://github.com/kripken/ammo.js/) to the build
 - [ ] Test glTF 2.0 Sample Models
     - [ ] Simple models for testing individual features
         - [ ] [Simple Skin](https://github.com/cx20/gltf-test/tree/master/tutorialModels/SimpleSkin)
@@ -43,8 +47,12 @@
         - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
     - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
 
+## [ ] July 2019
+- [ ] Update BabylonCpp core library to v4.0.0 (-> 95 %)
+- [x] Remove OimoCpp
+
 ## [x] June 2019
-- [x] Update to Babylon.js version v4.0.0 (-> 50 %)
+- [x] Update BabylonCpp core library to v4.0.0 (-> 50 %)
 - [x] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
     - [x] Add post-processes property grids
 - [x] Add Solid Particle System examples ([Documentation](https://doc.babylonjs.com/how_to/solid_particle_system))
@@ -61,7 +69,7 @@
     - [x] [Further PBR models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
 
 ## [x] May 2019
-- [x] Start update to Babylon.js version v4.0.0 (-> 25 %)
+- [x] Start update BabylonCpp core library to v4.0.0 (-> 25 %)
 - [x] Improve build management
     - [x] Add Clang compiler to Travis CI
     - [x] Add MacOSX target to Travis CI
