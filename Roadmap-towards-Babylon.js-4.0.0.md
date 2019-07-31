@@ -47,8 +47,8 @@
         - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
     - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
 
-## [ ] July 2019
-- [ ] Update BabylonCpp core library to v4.0.0 (-> 95 %)
+## [x] July 2019
+- [x] Update BabylonCpp core library to v4.0.0 (-> 95 %)
 - [x] Remove OimoCpp
 
 ## [x] June 2019
