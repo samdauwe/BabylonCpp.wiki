@@ -50,7 +50,7 @@
 ## [x] August 2019
 - [x] Update BabylonCpp core library to v4.0.0 (-> 99 %)
 - [x] Test offscreen rendering
-- [x] Replace SmplaeLauncher by SampleRunner
+- [x] Replace SampleLauncher by SampleRunner
 
 ## [x] July 2019
 - [x] Update BabylonCpp core library to v4.0.0 (-> 95 %)
