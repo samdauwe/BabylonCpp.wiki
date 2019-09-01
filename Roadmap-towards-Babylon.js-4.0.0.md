@@ -15,7 +15,7 @@
     - [ ] Shadows
     - [ ] Special FX
 
-## [ ] September 2019
+## [ ] October 2019
 - [ ] Resolve example scenes issues
     - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
@@ -29,7 +29,7 @@
     - [ ] Enable unit tests
     - [ ] Test examples
 
-## [ ] August 2019
+## [ ] September 2019
 - [ ] Finish update BabylonCpp core library to v4.0.0
 - [ ] Finish update glTF loader to version v4.0.0
 - [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
@@ -46,6 +46,11 @@
         - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
         - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
     - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
+
+## [x] August 2019
+- [x] Update BabylonCpp core library to v4.0.0 (-> 99 %)
+- [x] Test offscreen rendering
+- [x] Replace SmplaeLauncher by SampleRunner
 
 ## [x] July 2019
 - [x] Update BabylonCpp core library to v4.0.0 (-> 95 %)
