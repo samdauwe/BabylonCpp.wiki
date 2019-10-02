@@ -15,7 +15,7 @@
     - [ ] Shadows
     - [ ] Special FX
 
-## [ ] October 2019
+## [ ] December 2019
 - [ ] Resolve example scenes issues
     - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
@@ -25,11 +25,8 @@
     - [ ] Fix camera movement issue
     - [ ] Add Fire Material example
     - [ ] Add Fur Material example
-- [ ] Resolve VS2017 issues
-    - [ ] Enable unit tests
-    - [ ] Test examples
 
-## [ ] September 2019
+## [ ] November 2019
 - [ ] Finish update BabylonCpp core library to v4.0.0
 - [ ] Finish update glTF loader to version v4.0.0
 - [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
@@ -46,6 +43,23 @@
         - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
         - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
     - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
+
+## [ ] October 2019
+- [ ] Start update BabylonCpp core library to 4.1.0-alpha.17
+- [ ] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
+- [ ] Fix .babylon file loading issues
+- [ ] Fix [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer) scene graph
+- [ ] Improve animation support
+    - [ ] Add [Bones 101](https://www.babylonjs-playground.com/#QY1WYT#0) example
+- [ ] Test bigger scenes
+    - [ ] [Hill Valley demo](https://www.babylonjs.com/demos/hillvalley/)
+
+## [x] September 2019
+- [x] Investigate and test [BabylonNative](https://github.com/BabylonJS/BabylonNative)
+- [x] Start porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version
+- [x] Resolve VS2017 issues
+    - [x] Enable unit tests
+    - [x] Test examples
 
 ## [x] August 2019
 - [x] Update BabylonCpp core library to v4.0.0 (-> 99 %)
