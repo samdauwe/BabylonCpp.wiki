@@ -29,6 +29,10 @@
 ## [ ] November 2019
 - [ ] Finish update BabylonCpp core library to v4.0.0
 - [ ] Finish update glTF loader to version v4.0.0
+- [ ] Finish update BabylonCpp core library to 4.1.0-alpha.17
+- [ ] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
+- [ ] Improve animation support
+    - [ ] Add [Bones 101](https://www.babylonjs-playground.com/#QY1WYT#0) example
 - [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
     - [ ] Add texture preview
 - [ ] Add [ammo.js](https://github.com/kripken/ammo.js/) to the build
@@ -44,15 +48,12 @@
         - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
     - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
 
-## [ ] October 2019
-- [ ] Start update BabylonCpp core library to 4.1.0-alpha.17
-- [ ] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
-- [ ] Fix .babylon file loading issues
-- [ ] Fix [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer) scene graph
-- [ ] Improve animation support
-    - [ ] Add [Bones 101](https://www.babylonjs-playground.com/#QY1WYT#0) example
-- [ ] Test bigger scenes
-    - [ ] [Hill Valley demo](https://www.babylonjs.com/demos/hillvalley/)
+## [x] October 2019
+- [x] Start update BabylonCpp core library to 4.1.0-alpha.17
+- [x] Fix .babylon file loading issues
+- [x] Fix [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer) scene graph
+- [x] Test bigger scenes
+    - [x] [Hill Valley demo](https://www.babylonjs.com/demos/hillvalley/)
 
 ## [x] September 2019
 - [x] Investigate and test [BabylonNative](https://github.com/BabylonJS/BabylonNative)
