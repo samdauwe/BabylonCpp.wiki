@@ -1,13 +1,13 @@
 # Roadmap towards [Babylon.js 4.0.0](https://doc.babylonjs.com/whats-new)
 
 ## [ ] High level objectives
-- [ ] Update to Babylon.js version v4.0.0
+- [x Update to Babylon.js version v4.0.0
     - [ ] Core library
-    - [ ] glTF loader
+    - [x] glTF loader
     - [ ] Inspector
     - [ ] Materials library
     - [ ] Procedural textures library
-- [ ] Full Windows support
+- [x] Full Windows support
 - [ ] Full support for [glTF 2.0 model loading](https://doc.babylonjs.com/how_to/load_from_any_file_type)
 - [ ] Improve [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer)
 - [ ] Improve [feature support](https://doc.babylonjs.com/examples/):
@@ -16,21 +16,13 @@
     - [ ] Special FX
 
 ## [ ] December 2019
+- [ ] Finish Scene, Engine and Effect classes to v4.0.0
+- [ ] Finish update BabylonCpp core library to 4.1.0-alpha.17
+- [ ] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
 - [ ] Resolve example scenes issues
-    - [ ] Fix not rendering shadow in shadows example ([Documentation](https://doc.babylonjs.com/babylon101/shadows))
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
     - [ ] Debug animation blending
-- [ ] Finish materials library
-    - [ ] Fix camera movement issue
-    - [ ] Add Fire Material example
-    - [ ] Add Fur Material example
-
-## [ ] November 2019
-- [ ] Finish update BabylonCpp core library to v4.0.0
-- [ ] Finish update glTF loader to version v4.0.0
-- [ ] Finish update BabylonCpp core library to 4.1.0-alpha.17
-- [ ] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
 - [ ] Improve animation support
     - [ ] Add [Bones 101](https://www.babylonjs-playground.com/#QY1WYT#0) example
 - [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
@@ -47,6 +39,25 @@
         - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
         - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
     - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
+- [ ] Finish materials library
+    - [ ] Fix camera movement issue
+    - [ ] Fix Fire Material example
+    - [ ] Fix Fur Material example
+
+## [ ] November 2019
+- [x] Finish update glTF loader to version v4.0.0
+- [x] Improve code quality
+    - [x] Add support for clang-tidy
+    - [x] Resolve warnings reported by clang-tidy
+    - [x] Run clang-tidy to modernize the code
+    - [x] Make samples headerless
+    - [x] Fix common errors (i.e. sorting issue, issue related to removing items from vector)
+    - [x] Extend babylon_stl helper function file to improve code readability
+- [x] Remove hex planet generation extension because it is not support anymore
+- [x] Debug not working examples
+- [ ] Avoid recreating a scene when resizing the gui
+- [ ] Test bigger scenes
+    - [ ] [Espilit](https://www.babylonjs.com/demos/espilit/)
 
 ## [x] October 2019
 - [x] Start update BabylonCpp core library to 4.1.0-alpha.17
