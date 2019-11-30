@@ -43,8 +43,10 @@
     - [ ] Fix camera movement issue
     - [ ] Fix Fire Material example
     - [ ] Fix Fur Material example
+- [ ] Test bigger scenes
+    - [ ] [Espilit](https://www.babylonjs.com/demos/espilit/)
 
-## [ ] November 2019
+## [x] November 2019
 - [x] Finish update glTF loader to version v4.0.0
 - [x] Improve code quality
     - [x] Add support for clang-tidy
@@ -55,9 +57,13 @@
     - [x] Extend babylon_stl helper function file to improve code readability
 - [x] Remove hex planet generation extension because it is not support anymore
 - [x] Debug not working examples
-- [ ] Avoid recreating a scene when resizing the gui
-- [ ] Test bigger scenes
-    - [ ] [Espilit](https://www.babylonjs.com/demos/espilit/)
+- [x] Investigate how to avoid recreating a scene when resizing the gui
+- [x] Add RecastJS extension
+    - [x] Add Recast Navigation dependency
+    - [x] Add babylon core navigation headers
+    - [x] Port RecastJSPlugin and related files
+    - [x] Add [Crowds and navigation agents](https://doc.babylonjs.com/extensions/crowd) example
+
 
 ## [x] October 2019
 - [x] Start update BabylonCpp core library to 4.1.0-alpha.17
