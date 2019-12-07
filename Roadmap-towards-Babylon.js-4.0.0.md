@@ -1,12 +1,12 @@
 # Roadmap towards [Babylon.js 4.0.0](https://doc.babylonjs.com/whats-new)
 
 ## [ ] High level objectives
-- [x Update to Babylon.js version v4.0.0
+- [x] Update to Babylon.js version v4.0.0
     - [ ] Core library
     - [x] glTF loader
     - [ ] Inspector
-    - [ ] Materials library
-    - [ ] Procedural textures library
+    - [x] Materials library
+    - [x] Procedural textures library
 - [x] Full Windows support
 - [ ] Full support for [glTF 2.0 model loading](https://doc.babylonjs.com/how_to/load_from_any_file_type)
 - [ ] Improve [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer)
@@ -17,8 +17,8 @@
 
 ## [ ] December 2019
 - [ ] Finish Scene, Engine and Effect classes to v4.0.0
-- [ ] Finish update BabylonCpp core library to 4.1.0-alpha.17
-- [ ] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
+- [x] Finish update BabylonCpp core library to 4.1.0-alpha.17
+- [x] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
 - [ ] Resolve example scenes issues
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
