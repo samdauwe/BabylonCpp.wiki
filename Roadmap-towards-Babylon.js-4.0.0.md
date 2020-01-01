@@ -15,10 +15,8 @@
     - [ ] Shadows
     - [ ] Special FX
 
-## [ ] December 2019
+## [ ] February 2020
 - [ ] Finish Scene, Engine and Effect classes to v4.0.0
-- [x] Finish update BabylonCpp core library to 4.1.0-alpha.17
-- [x] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
 - [ ] Resolve example scenes issues
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
@@ -40,11 +38,32 @@
         - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
     - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
 - [ ] Finish materials library
-    - [ ] Fix camera movement issue
     - [ ] Fix Fire Material example
     - [ ] Fix Fur Material example
 - [ ] Test bigger scenes
     - [ ] [Espilit](https://www.babylonjs.com/demos/espilit/)
+
+## [ ] January 2020
+- [ ] Finish Scene class to v4.0.0
+- [ ] Finish porting BabylonCpp core library to 4.1.0-beta.13 (version 13/12/2019)
+- [ ] Continue work on WebAssemply POC
+    - [ ] Resolve rendering issues
+    - [ ] Debug asynchronous loading issues
+    - [ ] ...
+- [ ] Investigate ANGLE support
+- [ ] Debug rendering issues in the examples
+
+## [ ] December 2019
+- [x] Finish Engine and Effect classes to v4.0.0
+- [x] Finish update BabylonCpp core library to 4.1.0-alpha.17
+- [x] Finish porting [Node Material](https://doc.babylonjs.com/how_to/node_material) 4.1.0-alpha.17 version and enable in the build
+- [x] Start porting BabylonCpp core library to 4.1.0-beta.13 (version 13/12/2019)
+- [x] Start work on WebAssemply POC
+    - [x] Cleanup build scripts and extend for Emscripten toolchain
+    - [x] Implement asynchronous loading of files
+    - [x] Resolved build issues related to using Emscripten
+    - [x] Add support for SDL2
+    - [x] Investigate asynchronous asset loading in glTF loader
 
 ## [x] November 2019
 - [x] Finish update glTF loader to version v4.0.0
@@ -63,7 +82,6 @@
     - [x] Add babylon core navigation headers
     - [x] Port RecastJSPlugin and related files
     - [x] Add [Crowds and navigation agents](https://doc.babylonjs.com/extensions/crowd) example
-
 
 ## [x] October 2019
 - [x] Start update BabylonCpp core library to 4.1.0-alpha.17
