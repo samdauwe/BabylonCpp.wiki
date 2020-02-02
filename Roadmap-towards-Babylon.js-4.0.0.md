@@ -2,9 +2,9 @@
 
 ## [ ] High level objectives
 - [x] Update to Babylon.js version v4.0.0
-    - [ ] Core library
+    - [x] Core library
     - [x] glTF loader
-    - [ ] Inspector
+    - [x] Inspector
     - [x] Materials library
     - [x] Procedural textures library
 - [x] Full Windows support
@@ -15,7 +15,7 @@
     - [ ] Shadows
     - [ ] Special FX
 
-## [ ] February 2020
+## [ ] March 2020
 - [ ] Finish Scene, Engine and Effect classes to v4.0.0
 - [ ] Resolve example scenes issues
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
@@ -43,15 +43,20 @@
 - [ ] Test bigger scenes
     - [ ] [Espilit](https://www.babylonjs.com/demos/espilit/)
 
-## [ ] January 2020
+## [ ] February 2020
 - [ ] Finish Scene class to v4.0.0
 - [ ] Finish porting BabylonCpp core library to 4.1.0-beta.13 (version 13/12/2019)
 - [ ] Continue work on WebAssemply POC
     - [ ] Resolve rendering issues
     - [ ] Debug asynchronous loading issues
     - [ ] ...
-- [ ] Investigate ANGLE support
 - [ ] Debug rendering issues in the examples
+
+## [x] January 2020
+- [x] Continue porting BabylonCpp core library to 4.1.0-beta.13 (version 13/12/2019)
+- [x] Automatic sample regression tests
+- [x] Investigate ANGLE support
+- [x] Debug rendering issues in the examples
 
 ## [ ] December 2019
 - [x] Finish Engine and Effect classes to v4.0.0
