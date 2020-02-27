@@ -17,7 +17,6 @@
     - [ ] Special FX
 
 ## [ ] April-... 2020
-- [ ] Finish Scene, Engine and Effect classes to v4.0.0
 - [ ] Resolve example scenes issues
     - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
 - [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
