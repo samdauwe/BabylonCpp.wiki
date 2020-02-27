@@ -1,6 +1,6 @@
 # Roadmap towards [Babylon.js 4.0.0](https://doc.babylonjs.com/whats-new)
 
-## [ ] High level objectives
+## [x] High level objectives
 - [x] Update to Babylon.js version v4.0.0
     - [x] Core library
     - [x] glTF loader
@@ -8,49 +8,13 @@
     - [x] Materials library
     - [x] Procedural textures library
 - [x] Full Windows support
-- [ ] Full support for [glTF 2.0 model loading](https://doc.babylonjs.com/how_to/load_from_any_file_type)
-- [ ] Improve [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer)
-- [ ] Improve [feature support](https://doc.babylonjs.com/examples/):
-    - [ ] Animated skeletons
-    - [ ] Shadows
-    - [ ] Special FX
+- [x] Improve [feature support](https://doc.babylonjs.com/examples/):
+    - [x] Shadows
+    - [x] Special FX
 
-## [ ] March 2020
-- [ ] Finish Scene, Engine and Effect classes to v4.0.0
-- [ ] Resolve example scenes issues
-    - [ ] Debug Mesh Highlight example ([Documentation](https://doc.babylonjs.com/how_to/highlight_layer))
-- [ ] Add animation blending example ([Documentation](https://doc.babylonjs.com/babylon101/animations#animation-blending))
-    - [ ] Debug animation blending
-- [ ] Improve animation support
-    - [ ] Add [Bones 101](https://www.babylonjs-playground.com/#QY1WYT#0) example
-- [ ] Update [Inspector v2.0](https://doc.babylonjs.com/features/playground_debuglayer): third iteration
-    - [ ] Add texture preview
-- [ ] Add [ammo.js](https://github.com/kripken/ammo.js/) to the build
-- [ ] Test glTF 2.0 Sample Models
-    - [ ] Simple models for testing individual features
-        - [ ] [Simple Skin](https://github.com/cx20/gltf-test/tree/master/tutorialModels/SimpleSkin)
-        - [ ] [Interpolation Test](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/InterpolationTest)
-    - [ ] More complex models
-        - [ ] [2 Cylinder Engine](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/2CylinderEngine)
-        - [ ] [Reciprocating Saw](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/ReciprocatingSaw)
-        - [ ] [Gearbox Assy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/GearboxAssy)
-        - [ ] [Buggy](https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/Buggy)
-        - [ ] [Cornell box](https://github.com/Vinc3r/cornellBox) for BabylonJS
-    - [ ] [Feature Test Models](https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0)
-- [ ] Finish materials library
-    - [ ] Fix Fire Material example
-    - [ ] Fix Fur Material example
-- [ ] Test bigger scenes
-    - [ ] [Espilit](https://www.babylonjs.com/demos/espilit/)
-
-## [ ] February 2020
-- [ ] Finish Scene class to v4.0.0
-- [ ] Finish porting BabylonCpp core library to 4.1.0-beta.13 (version 13/12/2019)
-- [ ] Continue work on WebAssemply POC
-    - [ ] Resolve rendering issues
-    - [ ] Debug asynchronous loading issues
-    - [ ] ...
-- [ ] Debug rendering issues in the examples
+## [x] February 2020
+- [x] Continue porting BabylonCpp core library to 4.1.0-beta.13 (version 13/12/2019)
+- [x] Debug rendering issues in the examples
 
 ## [x] January 2020
 - [x] Continue porting BabylonCpp core library to 4.1.0-beta.13 (version 13/12/2019)
