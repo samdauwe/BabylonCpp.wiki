@@ -43,5 +43,6 @@
 - [ ] Test bigger scenes
     - [ ] [Espilit](https://www.babylonjs.com/demos/espilit/)
 
-## [ ] March 2020
-- [ ] Finish porting BabylonCpp core library to 4.1.0
+## [x] March 2020
+- [x] Finish porting BabylonCpp core library to 4.1.0
+- [x] Add class for reading and parsing the MTL file bundled with the obj file.
