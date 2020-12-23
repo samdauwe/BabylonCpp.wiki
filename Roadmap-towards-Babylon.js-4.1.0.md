@@ -1,7 +1,5 @@
-# Roadmap towards [Babylon.js 4.1.0](https://doc.babylonjs.com/whats-new)
-
 ## [x] High level objectives
-- [x] Update to Babylon.js version v4.1.0
+- [x] Update to [Babylon.js 4.1.0](https://doc.babylonjs.com/whats-new)
     - [x] Core library
     - [x] glTF loader
     - [x] Inspector

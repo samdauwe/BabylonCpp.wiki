@@ -1,4 +1,10 @@
-# Roadmap towards [Babylon.js 4.2.0](https://doc.babylonjs.com/whats-new)
+## [x] High level objectives
+- [x] Update to [Babylon.js 4.2.0](https://doc.babylonjs.com/whats-new)
+    - [x] Core library
+    - [x] glTF loader
+    - [x] Inspector
+    - [x] Materials library
+    - [x] Procedural textures library
 
 ## [ ] January 2021
 - [ ] Improve code quality

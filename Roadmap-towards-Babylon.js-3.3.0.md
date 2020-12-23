@@ -1,7 +1,5 @@
-# Roadmap towards [Babylon.js 3.3.0](https://doc.babylonjs.com/whats-new)
-
 ## [x] High level objectives
-- [x] Update to Babylon.js version v3.3.0
+- [x] Update to [Babylon.js 3.3.0](https://doc.babylonjs.com/whats-new)
 - [x] Improve code quality
 - [x] Improve [feature support](https://doc.babylonjs.com/examples/):
     - [x] PBR Materials
